@@ -1,13 +1,13 @@
-# m, n = map(int, input().split())
-# max = 0
+# My solution
+m, n = map(int, input().split())
+max = 0
 
-# for o in range(1, m * n, 2):
-#     max += 1
+for o in range(1, m * n, 2):
+    max += 1
 
-# print(max)
+print(max)
 
-# m, n = map(int, input().split())
+# AI generated solution
+m, n = map(int, input().split())
 
-# print((m * n) // 2)
-
-print(9 / 2)
+print((m * n) // 2)
